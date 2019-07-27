@@ -27,7 +27,10 @@ ACYONP-webinterface-01.jpg
 
 # Hardware Pictures
 
+PCB Used in the following pictures is the V1.1
+
 ACYONP-SMD-01.jpg
+NFC Reader is at the top of the Box, inside. putting the yubikey on top of the box will scan the yubikey neo / yubikey 5 nfc.
 ![ACYONP-SMD-01.jpg](images/ACYONP-SMD-01.jpg)
 
 ACYONP-SMD-02.jpg
